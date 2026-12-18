@@ -1,5 +1,7 @@
 # xiaozhi-diy-esp32s3
 
+<img src="docs/01-reposo-portada.jpg" width="400" alt="La pantalla de la placa DIY con Xiaozhi en reposo: fondo celeste, la hora arriba, el icono del WiFi a la izquierda y una carita en el centro.">
+
 **Español** · [English](README.en.md)
 
 [xiaozhi-esp32](https://github.com/78/xiaozhi-esp32) **de serie** (versión 2.6.0) para la placa DIY de
@@ -56,14 +58,18 @@ Hace falta Chrome o Edge en un ordenador y un cable USB-C de datos.
 6. En **Flash Address** pon `0x0`, elige el archivo y pulsa **Program**.
 7. **Deja la pestaña visible mientras graba**: si cambias de pestaña o minimizas el navegador, la
    grabación puede cortarse a medias. Si pasa, vuelve a empezar desde el paso 4.
-8. Al acabar, pulsa el botón RST de la placa (o desenchufa y enchufa).
+8. Al terminar, la placa se reinicia sola y arranca Xiaozhi: no hace falta desconectarla.
 
 Después:
 
 1. La placa abre un WiFi propio, `Xiaozhi-XXXX`. Conéctate desde el móvil y elige tu WiFi.
 2. En la pantalla sale un código de 6 cifras: añade el dispositivo con ese código en tu cuenta de
    [xiaozhi.me](https://xiaozhi.me).
+
+   <img src="docs/02-verificando-version.jpg" width="300" alt="La pantalla mientras el texto «Verificando nueva versión» se desplaza por arriba."> <img src="docs/03-codigo-6-cifras.jpg" width="300" alt="La pantalla en azul con un código de 6 cifras en un recuadro y, debajo, «Regístralo en xiaozhi.me › Agregar dispositivo».">
 3. Di «Hey Gigi» y habla.
+
+   <img src="docs/04-di-heygigi.jpg" width="300" alt="La pantalla en reposo con la hora, una carita y, abajo, el texto «Di «Heygigi» para despertarme».">
 
 ## Compilarlo tú
 
@@ -103,3 +109,5 @@ Para otra palabra de activación, cambia `--wake-word` por otro modelo de la
   están en `LICENSES.txt`, junto al binario en cada versión publicada.
 
 xiaozhi y xiaozhi.me son de sus autores; este repositorio no tiene relación con ellos.
+
+Guía paso a paso, con fotos: [Xiaozhi en un ESP32-S3: cómo instalarlo en español, paso a paso](https://latiddo.com/blog/xiaozhi-esp32-s3/).
