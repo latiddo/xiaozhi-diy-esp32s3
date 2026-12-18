@@ -1,5 +1,7 @@
 # xiaozhi-diy-esp32s3
 
+<img src="docs/01-reposo-portada.jpg" width="400" alt="The display of the DIY board with Xiaozhi idle: light blue background, the time at the top, the WiFi icon on the left and a small face in the middle.">
+
 [Español](README.md) · **English**
 
 **Stock** [xiaozhi-esp32](https://github.com/78/xiaozhi-esp32) (version 2.6.0) for the DIY board of
@@ -56,14 +58,18 @@ You need Chrome or Edge on a computer and a USB-C data cable.
 6. Set **Flash Address** to `0x0`, choose the file and click **Program**.
 7. **Keep the tab visible while it flashes**: if you switch tabs or minimise the browser, flashing
    can stop halfway. If that happens, start again from step 4.
-8. When it is done, press the board's RST button (or unplug it and plug it in again).
+8. When it is done, the board restarts on its own and boots Xiaozhi: no need to unplug it.
 
 Then:
 
 1. The board opens its own WiFi, `Xiaozhi-XXXX`. Connect to it from your phone and choose your WiFi.
 2. A 6-digit code shows on the display: add the device with that code in your
    [xiaozhi.me](https://xiaozhi.me) account.
+
+   <img src="docs/02-verificando-version.jpg" width="300" alt="The display while the text «Verificando nueva versión» (checking for a new version) scrolls across the top."> <img src="docs/03-codigo-6-cifras.jpg" width="300" alt="The display in blue with a 6-digit code in a box and, below it, «Regístralo en xiaozhi.me › Agregar dispositivo» (register it at xiaozhi.me › Add device).">
 3. Say "Hey Gigi" and talk.
+
+   <img src="docs/04-di-heygigi.jpg" width="300" alt="The idle display with the time, a small face and, at the bottom, the text «Di «Heygigi» para despertarme» (say Heygigi to wake me up).">
 
 ## Building it yourself
 
@@ -104,3 +110,5 @@ For English, use `--language en-US`.
   `LICENSES.txt`, next to the binary in each release.
 
 xiaozhi and xiaozhi.me belong to their authors; this repository is not affiliated with them.
+
+Step-by-step guide with photos (in Spanish): [Xiaozhi en un ESP32-S3: cómo instalarlo en español, paso a paso](https://latiddo.com/blog/xiaozhi-esp32-s3/).
